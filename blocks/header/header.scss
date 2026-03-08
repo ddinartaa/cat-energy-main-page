@@ -1,0 +1,68 @@
+@use '../../variables/colors.scss' as *;
+
+/* Базовые стили для header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    position: relative;
+  }
+  
+  .header__nav {
+    display: flex;
+    align-items: center;
+  }
+  
+  .header__link {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+  }
+  
+  .header__link_active {
+    border-bottom: 2px solid $green-color;
+  }
+  
+  /* Стили для иконки бургера (по умолчанию скрыта) */
+  .header__burger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+  }
+  
+  .header__burger span {
+    width: 25px;
+    height: 3px;
+    background-color: #000;
+    margin: 4px 0;
+    transition: 0.3s;
+  }
+  
+  /* Медиа-запрос для экранов до 1024px */
+  @media screen and (max-width: 1024px) {
+    /* Скрываем навигацию по умолчанию */
+    .header__nav {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      right: 0;
+      background-color: #fff;
+      width: 100%;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      z-index: 1;
+      gap: 15px;
+      padding-bottom: 30px;
+    }
+    
+    /* Показываем бургер-иконку */
+    .header__burger {
+      display: flex;
+    }
+    
+    /* Если меню активно, показываем его */
+    .header__nav.active {
+      display: flex;
+    }
+  }

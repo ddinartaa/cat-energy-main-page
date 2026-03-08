@@ -1,0 +1,75 @@
+@use '../../../variables/colors.scss' as *;
+@use '../../../mixins/mixins';
+
+.section-4 {
+    display: flex;
+    background-color: $gray-color;
+    padding: 0 100px 50px 100px;
+}
+.section-4 {
+    h1 {
+        font-size: 45px;
+    }
+}
+
+.section-4__text-block {
+    flex: 1;
+}
+.section-4__text-block {
+    p {
+        margin: 150px 0 80px 0;
+    }
+}
+
+.section-4__fieldset {
+    display: flex;
+    margin-bottom: 50px;
+}
+.section-4__fieldset {
+    fieldset {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 200px;
+        height: 50px;
+        margin-right: 10px;
+        @include mixins.set-border-radius(8px);
+    }
+    legend {
+        text-align: center;
+    }
+}
+
+.section-4__image {
+    width: 100%;
+}
+
+.section-4__image-text {
+    display: flex;
+    justify-content: center;
+}
+.section-4__image-text {
+    p {
+        margin: 0 20px;
+    }
+}
+
+@media (max-width: 1330px) {
+    .section-4 {
+        flex-direction: column;
+    }
+    .section-4__text-block {
+        p {
+            margin: 80px 0 50px 0;
+        }
+    }
+    .section-4__image-block {
+        display: flex;
+        justify-content: center;
+    }
+}
+@media (max-width: 600px) {
+    .section-4 {
+        padding: 0 50px 50px 50px;
+    }
+}

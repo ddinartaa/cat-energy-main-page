@@ -1,0 +1,16 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.footer__icon {
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 30px;
+    }
+}
